@@ -211,6 +211,7 @@
 - [Toptal](https://www.toptal.com) - Vetted network of elite freelance engineers and designers.
 - [Freelancer](https://www.freelancer.com) - Global marketplace for freelance contests and projects.
 - [Contra](https://contra.com) - Commission-free freelance marketplace for independents.
+- [AI Agency Search](https://aiagencysearch.com) - Free directory of AI agencies searchable by service, US city and industry.
 
 ## Learning Resources
 
