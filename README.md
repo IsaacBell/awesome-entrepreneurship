@@ -177,6 +177,7 @@
 - [Relay](https://www.relaypayments.com/) - Digital payments for logistics and trucking operations.
 - [FreshBooks](https://www.freshbooks.com) - Invoicing, accounting, and time tracking for small businesses.
 - [Wave](https://www.waveapps.com) - Free accounting, invoicing, and bookkeeping for small business.
+- [Receipt Edit](https://receiptedit.com/invoice-generator) - Free no-signup invoice and receipt generator that downloads a PDF.
 
 ### Payroll, HR & International Hiring
 
