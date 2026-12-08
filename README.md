@@ -64,6 +64,7 @@
 - [Dialpad](https://www.dialpad.com/) - AI-powered business phone and contact center platform.
 - [Aircall](https://aircall.io/) - Cloud-based call center and phone system for sales and support teams.
 - [Mint Mobile](https://www.mintmobile.com) - Budget prepaid wireless plans for keeping business and personal lines cheap.
+- [Genaya](https://www.genaya.com) - AI receptionist that answers calls, texts and chats for service businesses, with a call center, scheduling, CRM and invoicing in the same app.
 
 ### Project & Team Management
 
