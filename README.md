@@ -57,6 +57,7 @@
 - [Slack](https://slack.com) - Team messaging and collaboration hub.
 - [Signal](https://signal.org) - Secure, encrypted messaging for sensitive business conversations.
 - [Missive](https://missiveapp.com) - Collaborative team inbox combining email, chat, and tasks.
+- [Klarr](https://www.klarr.net/en) - AI-driven management platform for independent restaurants (bookings, customer file, menus, opening hours, reviews). The AI prepares and carries out most of the work; the restaurant owner stays in control.
 
 ### Business Phone Systems
 
