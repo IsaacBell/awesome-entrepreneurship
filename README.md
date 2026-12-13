@@ -13,6 +13,7 @@
 - [Sales & Marketing](#sales--marketing)
   - [Sales, CRM & Outreach](#sales-crm--outreach)
   - [Email Marketing](#email-marketing)
+  - [Social Media Management](#social-media-management)
   - [Market Research](#market-research)
   - [Communities](#communities)
 - [Product & Engineering](#product--engineering)
@@ -105,6 +106,10 @@
 - [Buttondown](https://buttondown.com) - Simple newsletter tool with a Markdown-friendly editor.
 - [MailerLite](https://www.mailerlite.com) - Affordable email marketing with automation and landing pages.
 - [Brevo](https://www.brevo.com) - Email marketing, automation, and CRM suite for growing businesses.
+
+### Social Media Management
+
+- [BulkPublish](https://www.bulkpublish.com) - Schedule and publish posts to 15 social networks from one place, with a shared inbox for comments and messages and built-in analytics.
 
 ### Market Research
 
