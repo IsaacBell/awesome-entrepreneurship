@@ -90,6 +90,7 @@
 ### Sales, CRM & Outreach
 
 - [Apollo.io](https://www.apollo.io) - All-in-one sales intelligence and engagement platform.
+- [FairValid](https://fairvalid.com) - Verify supplied email lists and find business contacts through a dashboard, REST API or hosted MCP; limited free credits.
 - [Hunter.io](https://hunter.io) - Email finding and verification service.
 - [Pipedrive](https://www.pipedrive.com) - Sales CRM built around a visual pipeline for deal tracking.
 - [Attio](https://attio.com/) - Modern, flexible CRM for fast-growing teams.
