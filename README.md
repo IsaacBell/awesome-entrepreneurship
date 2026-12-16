@@ -201,6 +201,7 @@
 - [Avalara](https://www.avalara.com) - Automated tax compliance for sales and use tax.
 - [TurboTax](https://turbotax.intuit.com) - DIY tax preparation software for individuals and small businesses.
 - [H&R Block](https://www.hrblock.com) - Tax preparation software and professional filing services.
+- [US State Seller's Permits](https://github.com/zylarai/us-state-selling-permits) - Open dataset of what each US state requires before your first taxable sale: permit, fee, deposits and renewal, sourced to official state pages.
 
 ## Ecommerce & Dropshipping
 
