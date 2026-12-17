@@ -150,6 +150,7 @@
 - [Remove.bg](https://www.remove.bg) - Instantly remove image backgrounds for product and marketing photos.
 - [Coolors](https://coolors.co) - Fast color palette generator for branding.
 - [Framer](https://www.framer.com) - Website builder for design-driven landing pages.
+- [SpokesX](https://www.spokesx.com) - AI spokesperson and short-form marketing video workspace for founders and teams, with brand profiles, reusable AI actors, pre-publish review, and free no-login planning tools.
 
 ### Analytics & Data
 
