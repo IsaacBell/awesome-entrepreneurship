@@ -201,6 +201,7 @@
 - [Avalara](https://www.avalara.com) - Automated tax compliance for sales and use tax.
 - [TurboTax](https://turbotax.intuit.com) - DIY tax preparation software for individuals and small businesses.
 - [H&R Block](https://www.hrblock.com) - Tax preparation software and professional filing services.
+- [SmartBizCalc](https://www.smartbizcalc.com) - 820+ free calculators covering self-employment tax, payroll, 1099 vs W-2 comparison, S-corp savings, break-even analysis, contractor pricing, and startup costs. No sign-up required.
 
 ## Ecommerce & Dropshipping
 
