@@ -120,6 +120,7 @@
 - [FlipWorth](https://flipworth.silentdirectivellc.com/?utm_source=awesome-entrepreneurship&utm_medium=resource-directory) - Photo-based resale price research for secondhand sellers: snap an item and get an estimated resale range, a buy or pass verdict, a suggested list price and where to sell it. Free to try in the browser, also on iPhone.
 - [DDScore](https://www.ddscore.ai/) - Early-stage company research that cross-checks claims in pitch decks and other records against public sources.
 - [QuestionPunk](https://www.questionpunk.com/) - Surveys and AI-moderated voice or chat interviews that ask customers follow-up questions.
+- [EarlyLore](https://earlylore.com/) - Compares software niches by estimated web traffic, the share going to the top three products, and median entry prices.
 
 ### Communities
 
