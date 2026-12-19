@@ -140,6 +140,7 @@
 - [Amplitude](https://amplitude.com) - Product analytics for understanding user behavior.
 - [Mixpanel](https://mixpanel.com) - Product analytics with funnels, retention, and cohorts.
 - [UserVoice](https://www.uservoice.com) - Feedback management and customer insights for product teams.
+- [ExoChat NPS Calculator](https://exo-chat.com/nps-calculator/?utm_source=github-entrepreneurship&utm_medium=github&utm_campaign=exochat) - Free Net Promoter Score calculator with margin of error that compares two surveys in the browser, no sign-up.
 
 ### Design
 
