@@ -46,6 +46,7 @@
 - [Blockchain Chicken Farm](https://us.macmillan.com/books/9780374538668/blockchainchickenfarm/) - On tech, rural China, and what technological progress does to ordinary people.
 
 - [The Offshore Trap](https://books.apple.com/us/book/the-offshore-trap/id6746251754) - Shehryar T. Ali on how software outsourcing relationships go wrong (2025).
+- [How to Make Money with AI Bots: A Practical Field Manual](https://orbithill.com/ai-bots-ebook/) - OrbitHill Press guide comparing 7 AI bot business models by startup cost, time to first dollar, distribution bottleneck and failure mode (paid ebook).
 
 ## Operations
 
