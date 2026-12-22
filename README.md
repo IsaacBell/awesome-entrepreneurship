@@ -183,6 +183,7 @@
 - [FreshBooks](https://www.freshbooks.com) - Invoicing, accounting, and time tracking for small businesses.
 - [Wave](https://www.waveapps.com) - Free accounting, invoicing, and bookkeeping for small business.
 - [Receipt Edit](https://receiptedit.com/invoice-generator) - Free no-signup invoice and receipt generator that downloads a PDF.
+- [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) - Free pricing, profit, tax and invoice calculators for US service trades like cleaning, roofing, HVAC and plumbing.
 
 ### Payroll, HR & International Hiring
 
