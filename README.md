@@ -201,6 +201,7 @@
 - [Avalara](https://www.avalara.com) - Automated tax compliance for sales and use tax.
 - [TurboTax](https://turbotax.intuit.com) - DIY tax preparation software for individuals and small businesses.
 - [H&R Block](https://www.hrblock.com) - Tax preparation software and professional filing services.
+- [VAT GPT](https://vatgpt.de/en) - German tax software in the browser for online sellers on Amazon and eBay, self-employed people and small businesses. It prepares advance VAT returns, annual VAT returns, EÜR (income surplus statement), trade tax and income tax returns and, with VAT GPT Pro, sends them to the tax office through ELSTER. With VAT GPT Pro it sends OSS returns directly to the Federal Central Tax Office (BZSt).
 
 ## Ecommerce & Dropshipping
 
