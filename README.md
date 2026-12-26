@@ -94,6 +94,7 @@
 - [Pipedrive](https://www.pipedrive.com) - Sales CRM built around a visual pipeline for deal tracking.
 - [Attio](https://attio.com/) - Modern, flexible CRM for fast-growing teams.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. [API](https://api.datacircle.dev/v1), no key.
+- [FirstSales](https://firstsales.io) - AI SDR for cold email that researches each lead, then writes and sends personal emails. Paid, $1 3-day trial.
 
 ### Email Marketing
 
