@@ -229,6 +229,7 @@
 - [Awesome Startup](https://github.com/khilnani/awesome-startup#readme)
 - [Awesome Business](https://github.com/rama02/awesome-business#readme)
 - [Awesome Productivity](https://github.com/primaryobjects/awesome-productivity#readme)
+- [Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups#readme)
 
 ## License
 
