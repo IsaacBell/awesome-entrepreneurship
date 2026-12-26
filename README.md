@@ -210,6 +210,8 @@
 - [How to Make NFC Amiibo Cards](https://electronics.alibaba.com/buyingguides/how-to-make-nfc-amiibo-cards-a-practical-2026-guide) - Practical guide to producing NFC Amiibo cards as a product line.
 - [PlushSource](https://plushsource.com) - Free directory for finding a factory to make a custom plush toy, listing each manufacturer's minimum order, sample and production times and OEM/ODM capability as published on its own site.
 
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Free calculator for Whatnot sellers: category and tier commission plus payment processing on price, shipping and tax, with payout and break-even price. No sign-up.
+
 ## Freelancing & Marketplaces
 
 - [Upwork](https://www.upwork.com) - Freelance marketplace for long- and short-term projects.
