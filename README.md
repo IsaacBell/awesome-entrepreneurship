@@ -183,6 +183,7 @@
 - [FreshBooks](https://www.freshbooks.com) - Invoicing, accounting, and time tracking for small businesses.
 - [Wave](https://www.waveapps.com) - Free accounting, invoicing, and bookkeeping for small business.
 - [Receipt Edit](https://receiptedit.com/invoice-generator) - Free no-signup invoice and receipt generator that downloads a PDF.
+- [InvoiceVan Handyman Invoice Template](https://invoicevan.com/handyman-invoice-template) - Splits labor, parts and deposits on a repair invoice, with two jobs free and paid plans after that.
 
 ### Payroll, HR & International Hiring
 
