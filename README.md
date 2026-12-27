@@ -170,6 +170,7 @@
 - [US State LLC Fees](https://github.com/zylarai/us-state-llc-fees) - Open dataset of the fee to form an LLC and the yearly cost to keep it in all 50 states and DC, sourced to official state pages.
 - [Rocket Lawyer](https://www.rocketlawyer.com) - Affordable legal documents and attorney help for small businesses.
 - [Business Texting Laws by State](https://www.advai.cloud/texting-laws) - Free state-by-state table of US laws on business text messages, including consent rules and permitted texting hours, written from the statutes.
+- [BaseAcross](https://baseacross.com/) - Forms Wyoming and Delaware LLCs and C-Corps for founders who live outside the US, and applies for the EIN without a Social Security Number.
 
 ### Banking, Finance & Bookkeeping
 
