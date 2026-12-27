@@ -150,6 +150,7 @@
 - [Remove.bg](https://www.remove.bg) - Instantly remove image backgrounds for product and marketing photos.
 - [Coolors](https://coolors.co) - Fast color palette generator for branding.
 - [Framer](https://www.framer.com) - Website builder for design-driven landing pages.
+- [AgencyX](https://agencyx.dev) - Website builder for small businesses, edited by clicking, with a built-in AI assistant or from an AI agent over MCP; hosting, blog and forms included, with a free plan.
 
 ### Analytics & Data
 
