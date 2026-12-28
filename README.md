@@ -183,6 +183,7 @@
 - [FreshBooks](https://www.freshbooks.com) - Invoicing, accounting, and time tracking for small businesses.
 - [Wave](https://www.waveapps.com) - Free accounting, invoicing, and bookkeeping for small business.
 - [Receipt Edit](https://receiptedit.com/invoice-generator) - Free no-signup invoice and receipt generator that downloads a PDF.
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) - Free no-signup calculator for Stripe card and ACH fees, including the amount to charge to net a target after fees.
 
 ### Payroll, HR & International Hiring
 
