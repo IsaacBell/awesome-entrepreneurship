@@ -94,6 +94,7 @@
 - [Pipedrive](https://www.pipedrive.com) - Sales CRM built around a visual pipeline for deal tracking.
 - [Attio](https://attio.com/) - Modern, flexible CRM for fast-growing teams.
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website. [API](https://api.datacircle.dev/v1), no key.
+- [LinkedCamp](https://www.linkedcamp.com/mcp) - LinkedIn and email outreach with a remote MCP server for campaigns, leads, replies and reports.
 
 ### Email Marketing
 
